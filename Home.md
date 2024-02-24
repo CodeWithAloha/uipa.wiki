@@ -21,3 +21,9 @@ The benefits:
 - Ease of use: The form provided by the [Office of Information Practices](https://oip.hawaii.gov/) has the opportunity for mistakes (extending the already extremely long turn around time). Creating a web version should resolve some of the common filling out of the form mistakes. [See more forms here](https://oip.hawaii.gov/forms/)
 - Transparency: Open sourcing the records request process allows everyone who is interested in the same information to look up previous requests if they are available, or at least their request will help the next person.
 
+# More Information
+
+Some relevant readings for a deeper look into the project:
+
+- [Guide to Hawaii’s Uniform Information Practices Act](https://oip.hawaii.gov/wp-content/uploads/2018/10/October-2018-UIPA-Manual.pdf)
+- [UIPA.org's FAQ](https://uipa.org/help/faq/)
