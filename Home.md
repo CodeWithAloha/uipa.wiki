@@ -15,7 +15,8 @@ Before contributing to the project, there are a few things, organizations, and e
 
 ## Organizations
 
-- [Public First Law Center](https://www.publicfirstlaw.org/). This is our community partner organization for this project, handling many of the legal related questions as well as providing the hosting infrastructure needed to run UIPA.org.
+- [Public First Law Center](https://www.publicfirstlaw.org/). This is our local community partner organization for this project, handling many of the legal related questions as well as providing the hosting infrastructure needed to run UIPA.org.
+- [Open Knowledge Foundation Germany](https://okfn.de/en/). Involved with the `Code for Germany` movement, this is the organization who publishes the underlying codebase (fork) we are using. For more information, consider [reading more here](https://github.com/CodeWithAloha/uipa/wiki/Technical-Onboarding).  
 
 # The Mission
 
