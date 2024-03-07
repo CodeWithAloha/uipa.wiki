@@ -1,10 +1,22 @@
 > Note: This document's purpose is meant to serve as a technical onboarding guide for new developers to the UIPA.org project. For a top level view of the project, consider [starting here](https://github.com/CodeWithAloha/uipa/wiki).
 
-If you find yourself needing assistance (or just want to bounce ideas around), the `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat. If you are setting up your development environment for the first time, you should follow one of the guides we have in order to start contributing.
+### Need help or want to discuss things?
 
-[The UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we are going to be keeping track of the work. As it is quite hard to parse [the issue tree](https://github.com/CodeWithAloha/uipa/issues/43), this project board will be kept up to date with the "what's next" issues on deck and ready to be taken up.
+The `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat. If you are setting up your development environment for the first time, please follow one of the guides (_to be done_) to start contributing.
+
+### How can I help?
+
+The [UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we keep track of the work to be done. It's a Github Task Board but let's call it our **project board**. It can be difficult to understand all of the [issues](https://github.com/CodeWithAloha/uipa/issues/43) so this **project board** will be kept up to date so we can all see what needs to be done and what's being worked on.
 
 # Overview
+
+Froide is a Freedom of Information portal software written in Python using the Django framework. It uses the built-in Django Admin interface to manage and update entities. User management and authentication are also handled by the Django framework. 
+
+The name, _Froide_, comes from "Freedom of Information de" where _de_ stands for Germany. 
+
+For more information about Froide, check out [the docs](https://froide.readthedocs.io/en/latest/about/) and/or [the repository](https://github.com/okfde/froide).
+
+If you aren't familiar with Django, some of the commands used can be explained by referring to https://docs.djangoproject.com/en/4.2/ref/django-admin/. It is preferrable to use `python manage.py` instead of `django-admin` because it is more specific to the project that you are working on.
 
 UIPA.org is powered by two main @CodeWithAloha repositories, [CodeWithAloha/froide](https://github.com/codewithaloha/froide) and [CodeWithAloha/uipa](https://github.com/codewithaloha/uipa). A quick diagram as to how these interact:
 
@@ -14,7 +26,6 @@ flowchart TD
     uipa-- Underlying Froide App -->froide
 ```
 
-"Froide" (stemming from "Freedom of Information de", de for Germany), is a Freedom of Information portal software written in Python with Django. It uses a few built-in Django key features, such as an Admin interface to manage and update entities and user management and authentication. For more information about froide, check out [the docs](https://froide.readthedocs.io/en/latest/about/) and/or [the repository](https://github.com/okfde/froide).
 
 In simple terms, [CodeWithAloha/froide](https://github.com/codewithaloha/froide) is the core repo while [CodeWithAloha/uipa](https://github.com/codewithaloha/uipa) applies a theme on top of it. In which case, it is _very_ likely any work you take on will be done in CodeWithAloha/uipa, and not CodeWithAloha/froide. See [Theming Froide](https://froide.readthedocs.io/en/latest/theming/) for a quick explanation.
 
@@ -34,13 +45,14 @@ If you are wondering what this looks like in practice (other than UIPA.org), htt
 
 # Getting Started
 
-> Note: If you are just looking to pick up a task and don't need an explainer, check out the [UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14/views/1) and pick a task from the "TODO" column.
+> Note: If you are just looking to pick up a task and don't need an explanation, go to the [project board](https://github.com/orgs/CodeWithAloha/projects/14/views/1), pick a task from the "TODO" column, and assign it to yourself.
 
-[This issue](https://github.com/CodeWithAloha/uipa/issues/43) contains the bodies of work for this project in linked children issues. If you find yourself willing and a bit adventurous, you can click through the parents/children of that issue and see how the work is eventually going to fit together. Bodies of work are split by different labels (Epics, Tasks, ...etc) usually due to the scope of the work (see a brief explanation by Atlassian's ["Stories, epics, and initiatives"](https://www.atlassian.com/agile/project-management/epics-stories-themes) for a brief explanation).
+The work that needs to be done for UIPA.org is described in [[INITIATIVE] A new and improved UIPA.org](https://github.com/CodeWithAloha/uipa/issues/43). Details are linked to issues grouped into bodies of work. You can click through the various issues to see how everything will eventually fit together. Bodies of work are grouped by labels (Epics, Tasks, etc.) related to the scope of the work. For a brief explanation epics, taks, etc. see Atlassian's ["Stories, epics, and initiatives"](https://www.atlassian.com/agile/project-management/epics-stories-themes).
 
-Most of the time, you will be picking up a "Task" which will lead into a larger "Epic". These "Epic"s focus on delivering large bodies of work, while tasks focus on individual work items.
+Most of the time, you will be picking up a "Task" which will lead into a larger "Epic". These "Epic"s focus on delivering larger bodies of work, while tasks focus on individual work items.
 
 # Related Items
 
 - Froide's Documentation: https://froide.readthedocs.io/en/latest/
 - Fragdenstaat_de's Code Repository: https://github.com/okfde/fragdenstaat_de
+- Frequently Asked Questions about UIPA.org: https://uipa.org/help/faq/
