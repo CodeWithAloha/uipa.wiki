@@ -2,7 +2,7 @@
 
 If you find yourself needing assistance (or just want to bounce ideas around), the `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat. If you are setting up your development environment for the first time, you should follow one of the guides we have in order to start contributing.
 
-[This GitHub Project Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we are going to be keeping track of the work. As it is quite hard to parse [the issue tree](https://github.com/CodeWithAloha/uipa/issues/43), this project board will be kept up to date with the "what's next" issues on deck and ready to be taken up.
+[The UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we are going to be keeping track of the work. As it is quite hard to parse [the issue tree](https://github.com/CodeWithAloha/uipa/issues/43), this project board will be kept up to date with the "what's next" issues on deck and ready to be taken up.
 
 # Overview
 
