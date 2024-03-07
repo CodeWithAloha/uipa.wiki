@@ -1,5 +1,9 @@
 > Note: This document's purpose is meant to serve as a technical onboarding guide for new developers to the UIPA.org project. For a top level view of the project, consider [starting here](https://github.com/CodeWithAloha/uipa/wiki).
 
+If you find yourself needing assistance (or just want to bounce ideas around), the `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat. If you are setting up your development environment for the first time, you should follow one of the guides we have in order to start contributing.
+
+[This GitHub Project Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we are going to be keeping track of the work. As it is quite hard to parse [the issue tree](https://github.com/CodeWithAloha/uipa/issues/43), this project board will be kept up to date with the "what's next" issues on deck and ready to be taken up.
+
 # Overview
 
 UIPA.org is powered by two main @CodeWithAloha repositories, [CodeWithAloha/froide](https://github.com/codewithaloha/froide) and [CodeWithAloha/uipa](https://github.com/codewithaloha/uipa). A quick diagram as to how these interact:
@@ -35,10 +39,6 @@ If you are wondering what this looks like in practice (other than UIPA.org), htt
 [This issue](https://github.com/CodeWithAloha/uipa/issues/43) contains the bodies of work for this project in linked children issues. If you find yourself willing and a bit adventurous, you can click through the parents/children of that issue and see how the work is eventually going to fit together. Bodies of work are split by different labels (Epics, Tasks, ...etc) usually due to the scope of the work (see a brief explanation by Atlassian's ["Stories, epics, and initiatives"](https://www.atlassian.com/agile/project-management/epics-stories-themes) for a brief explanation).
 
 Most of the time, you will be picking up a "Task" which will lead into a larger "Epic". These "Epic"s focus on delivering large bodies of work, while tasks focus on individual work items.
-
-[This GitHub Project Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we are going to be keeping track of the work. As it is quite hard to parse the issue tree, this project board will be kept up to date with the "what's next" issues on deck and ready to be taken up.
-
-If you find yourself needing assistance (or just want to bounce ideas around), the `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat. If you are setting up your development environment for the first time, you should follow one of the guides we have in order to start contributing.
 
 # Related Items
 
