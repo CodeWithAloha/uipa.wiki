@@ -1,10 +1,10 @@
 > Note: This document's purpose is meant to serve as a technical onboarding guide for new developers to the UIPA.org project. For a top level view of the project, start with the [Wiki](https://github.com/CodeWithAloha/uipa/wiki).
 
-### Need help or want to discuss things?
+# Need help or want to discuss things?
 
 The `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat. If you are setting up your development environment for the first time, please follow one of the guides (_to be done_) to start contributing.
 
-### How can I help?
+# How can I help?
 
 The [UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we keep track of the work to be done. It's a Github Task Board but let's call it our **project board**. It can be difficult to understand all of the [issues](https://github.com/CodeWithAloha/uipa/issues/43) so this **project board** will be kept up to date so we can all see what needs to be done and what's being worked on.
 
@@ -44,10 +44,10 @@ flowchart LR
 
 Since this is a project with some history, there are various old artifacts present in each of the repositories. The UIPA.org repositories are:
 - [CodeWithAloha/uipa](https://github.com/codewithaloha/uipa)
-  - `main` branch - Containing the code for the new and updated UIPA.org theme, this contains a new pull from the repo https://github.com/okfde/froide-theme
-  - `master`branch - Last touched by @ryankanno as of 2018, should be feature complete and contain the features added on top of the initial fork
+  - `main` branch - Contains the code for the new and updated UIPA.org theme including a fresh pull from https://github.com/okfde/froide-theme
+  - `master` branch - Last touched by @ryankanno as of 2018, should be feature complete and contains the features added on top of the initial fork
 - [CodeWithAloha/froide](https://github.com/codewithaloha/froide)
-  - `main` branch - Contains the code of a fresh pull from core repo of https://github.com/okfde/froide
+  - `main` branch - Contains the code from a fresh pull of https://github.com/okfde/froide
   - `master` branch - Last touched by @ryankanno as of 2018, the code of the current portal
 
 > Note: As part of the revamping UIPA.org project, we are planning on pulling updated versions of both forks. This is so we can absorb new features, bugfixes, and patches naturally.
