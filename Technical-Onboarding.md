@@ -8,7 +8,7 @@ The `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithalo
 
 Our **project board**, [UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14), is how we keep track of the work to be done. It can be difficult to understand all of the [issues](https://github.com/CodeWithAloha/uipa/issues/43) so this **project board** will be kept up to date so we can all see what needs to be done and what's being worked on.
 
-If you are setting up your development environment for the first time, please follow the [Setting Up Your Development Environment](<#dev-env-setup>) section below.
+If you are setting up your development environment for the first time, please follow the [Setting Up Your Development Environment](#setting-up-your-development-environment) section below.
 
 # Overview
 
@@ -16,7 +16,9 @@ Froide is a Freedom of Information portal software written in Python using the D
 
 The name, _Froide_, comes from "Freedom of Information de" where _de_ stands for Germany. 
 
-For more information about Froide, check out its [docs](https://froide.readthedocs.io/en/latest/about/) and [repository](https://github.com/okfde/froide). Unfortunately, the docs are stuck in 2018 as can be seen by the reference to Django 1.11 (the last version to support Python 2.7) vs 5.0.3 (released 03/04/2024).
+For more information about Froide, check out its [docs](https://froide.readthedocs.io/en/latest/about/) and [repository](https://github.com/okfde/froide).
+> [!Caution]
+> Unfortunately, the docs are stuck in 2018 as can be seen by the reference to Django 1.11 (the last version to support Python 2.7) vs 5.0.3 (released 03/04/2024).
 
 If you aren't familiar with Django, some of the commands used can be explained by referring to https://docs.djangoproject.com/en/4.2/ref/django-admin/. It is preferrable to use `python manage.py` instead of `django-admin` because it is more specific to the project that you are currently working on.
 
@@ -58,15 +60,15 @@ If you are wondering what this looks like in practice (other than UIPA.org), htt
 
 # Getting Started
 
-> Note: If you are just looking to pick up a task and don't need an explanation, go to the [project board](https://github.com/orgs/CodeWithAloha/projects/14/views/1), pick a task from the "TODO" column, and assign it to yourself.
-
-## [Setting Up Your Development Environment](<dev-env-setup>)
+## Setting Up Your Development Environment
 
 Set up your development environment by following the [Development](https://github.com/codewithaloha/froide#development) section in the [CodeWithAloha/froide](https://github.com/codewithaloha/froide) repository.
 
 ## Work on an issue
 
 The work that needs to be done for UIPA.org is described in the [[INITIATIVE] A new and improved UIPA.org](https://github.com/CodeWithAloha/uipa/issues/43) issue. Details are linked to issues grouped into bodies of work by labels (Epics, Tasks, etc.) related to the scope of the work. You can click through the various issues to see how everything will eventually fit together. Most of the time, you will be picking up a "Task" which will lead into a larger "Epic". These "Epic"s focus on delivering larger bodies of work, while tasks focus on individual work items. For a brief explanation of epics, tasks, etc. see Atlassian's ["Stories, epics, and initiatives"](https://www.atlassian.com/agile/project-management/epics-stories-themes).
+
+To start working on a task, go to the [project board](https://github.com/orgs/CodeWithAloha/projects/14/views/1), pick one from the "TODO" column, and assign it to yourself. If you're going to work on a task that someone else is already assigned to, check with them about working together, and then either one can assign you to that task. There can be multiple people assigned to a task.
 
 # Related Items
 
