@@ -2,11 +2,13 @@
 
 # Need help or want to discuss things?
 
-The `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat. If you are setting up your development environment for the first time, please follow one of the guides (_to be done_) to start contributing.
+The `#project-uipa` channel in the [codewithaloha.slack.com](https://codewithaloha.slack.com/) is the right place to chat.
 
 # How can I help?
 
-The [UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14) is how we keep track of the work to be done. It's a Github Task Board but let's call it our **project board**. It can be difficult to understand all of the [issues](https://github.com/CodeWithAloha/uipa/issues/43) so this **project board** will be kept up to date so we can all see what needs to be done and what's being worked on.
+Our **project board**, [UIPA.org Development Board](https://github.com/orgs/CodeWithAloha/projects/14), is how we keep track of the work to be done. It can be difficult to understand all of the [issues](https://github.com/CodeWithAloha/uipa/issues/43) so this **project board** will be kept up to date so we can all see what needs to be done and what's being worked on.
+
+If you are setting up your development environment for the first time, please follow the [Setting Up Your Development Environment](<#dev-env-setup>) section below.
 
 # Overview
 
@@ -58,7 +60,11 @@ If you are wondering what this looks like in practice (other than UIPA.org), htt
 
 > Note: If you are just looking to pick up a task and don't need an explanation, go to the [project board](https://github.com/orgs/CodeWithAloha/projects/14/views/1), pick a task from the "TODO" column, and assign it to yourself.
 
+## [Setting Up Your Development Environment](<dev-env-setup>)
+
 Set up your development environment by following the [Development](https://github.com/codewithaloha/froide#development) section in the [CodeWithAloha/froide](https://github.com/codewithaloha/froide) repository.
+
+## Work on an issue
 
 The work that needs to be done for UIPA.org is described in the [[INITIATIVE] A new and improved UIPA.org](https://github.com/CodeWithAloha/uipa/issues/43) issue. Details are linked to issues grouped into bodies of work by labels (Epics, Tasks, etc.) related to the scope of the work. You can click through the various issues to see how everything will eventually fit together. Most of the time, you will be picking up a "Task" which will lead into a larger "Epic". These "Epic"s focus on delivering larger bodies of work, while tasks focus on individual work items. For a brief explanation of epics, tasks, etc. see Atlassian's ["Stories, epics, and initiatives"](https://www.atlassian.com/agile/project-management/epics-stories-themes).
 
