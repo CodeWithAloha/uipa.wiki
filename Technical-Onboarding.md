@@ -64,6 +64,128 @@ If you are wondering what this looks like in practice (other than UIPA.org), htt
 
 Set up your development environment by following the [Development](https://github.com/codewithaloha/froide#development) section in the [CodeWithAloha/froide](https://github.com/codewithaloha/froide) repository.
 
+### Notes for https://github.com/codewithaloha/froide at commit 5584e46
+
+As of 03/112024, you should be able to get a running website.
+
+- Python 3.8 (end of life 10/2024)
+  - You should be able to follow all of the steps in the [Instructions](https://github.com/codewithaloha/froide#instructions-1) section of the [The Backend](https://github.com/codewithaloha/froide#the-backend).
+
+- Python 3.12 (released 10/02/2023)
+  - You'll need to change some of the versions specified in `requirements-test.txt`.
+
+  ```
+  froide (main)$ git diff requirements-test.txt 
+  diff --git a/requirements-test.txt b/requirements-test.txt
+  index de4e71bd..a4a73bac 100644
+  --- a/requirements-test.txt
+  +++ b/requirements-test.txt
+  @@ -8,7 +8,7 @@
+       # via -r requirements.in
+   -e git+https://github.com/okfde/pygtail.git@3be17b00f55781caba62d589bcf8aceb0805a58c#egg=pygtail
+       # via -r requirements.in
+  -aiohttp==3.8.4
+  +aiohttp
+       # via geoip2
+   aiosignal==1.3.1
+       # via aiohttp
+  @@ -27,7 +27,7 @@ attrs==23.1.0
+       #   jsonschema
+   beautifulsoup4==4.12.2
+       # via -r requirements-test.in
+  -billiard==3.6.4.0
+  +billiard
+       # via celery
+   black==23.3.0
+       # via -r requirements-test.in
+  @@ -35,7 +35,7 @@ bleach==6.0.0
+       # via -r requirements.in
+   brotli==1.0.9
+       # via fonttools
+  -celery==5.2.7
+  +celery>5.2.7
+       # via
+       #   -r requirements.in
+     #   django-celery-beat
+  @@ -126,7 +126,7 @@ django-celery-beat==2.5.0
+       # via -r requirements.in
+   django-celery-email==3.0.0
+       # via -r requirements.in
+  -django-configurations==2.4.1
+  +django-configurations>=2.4.2
+       # via -r requirements.in
+   django-contrib-comments==2.2.0
+       # via -r requirements.in
+  @@ -226,7 +226,7 @@ freetype-py==2.3.0
+       # via
+       #   reportlab
+       #   rlpycairo
+  -frozenlist==1.3.3
+  +frozenlist
+       # via
+       #   aiohttp
+       #   aiosignal
+  @@ -234,7 +234,7 @@ future==0.18.3
+       # via django-json-widget
+   geoip2==4.7.0
+       # via -r requirements.in
+  -greenlet==2.0.1
+  +greenlet>=3
+       # via playwright
+   html5lib==1.1
+       # via weasyprint
+  @@ -264,11 +264,11 @@ jsonschema==4.17.3
+       #   drf-spectacular
+   jwcrypto==1.4.2
+       # via django-oauth-toolkit
+  -kombu==5.2.4
+  +kombu>5.2.4
+       # via celery
+   libcst==0.4.9
+       # via monkeytype
+  -lxml==4.9.2
+  +lxml
+       # via
+       #   -r requirements.in
+       #   feedgen
+  @@ -313,7 +313,7 @@ pbr==5.11.1
+       # via -r requirements-test.in
+   phonenumbers==8.13.11
+       # via -r requirements.in
+  -pikepdf==7.0.0
+  +pikepdf
+       # via
+       #   -r requirements.in
+       #   django-filingcabinet
+  @@ -329,7 +329,7 @@ platformdirs==3.5.1
+       # via
+       #   black
+       #   virtualenv
+  -playwright==1.33.0
+  +playwright
+       # via pytest-playwright
+   pluggy==1.0.0
+       # via pytest
+  @@ -337,10 +337,8 @@ pre-commit==3.3.2
+       # via -r requirements-test.in
+   prompt-toolkit==3.0.38
+       # via click-repl
+  -psycopg[binary]==3.1.9
+  +psycopg[binary]
+       # via -r requirements.in
+  -psycopg-binary==3.1.9
+  -    # via psycopg
+   pycairo==1.23.0
+       # via rlpyca
+  ```
+- Python 3.9, 3.10, and 3.11
+  - You can try using the all of the same changes to `requirements-test.txt` as Python 3.12 or selectively adding them as you hit build errors for various packages. For example: `ERROR: Failed building wheel for greenlet`.
+
+- We are using `Django 4.2.1` so refer to the [Django 4.2 Documentation](https://docs.djangoproject.com/en/4.2/) with suggestions for [First steps](https://docs.djangoproject.com/en/4.2/#first-steps) and links to tutorials.
+
+When you install dependencies for the project, `pip` reads the `requirements-test.txt` file and tries to figure out all of the dependency relationships based on the the versions that are specified in `requirements-test.txt`. Relaxing the version specification lets `pip` find versions that work with the versions of Python and all of the packages that you are using.
+
+
 ## Work on an issue
 
 The work that needs to be done for UIPA.org is described in the [[INITIATIVE] A new and improved UIPA.org](https://github.com/CodeWithAloha/uipa/issues/43) issue. Details are linked to issues grouped into bodies of work by labels (Epics, Tasks, etc.) related to the scope of the work. You can click through the various issues to see how everything will eventually fit together. Most of the time, you will be picking up a "Task" which will lead into a larger "Epic". These "Epic"s focus on delivering larger bodies of work, while tasks focus on individual work items. For a brief explanation of epics, tasks, etc. see Atlassian's ["Stories, epics, and initiatives"](https://www.atlassian.com/agile/project-management/epics-stories-themes).
