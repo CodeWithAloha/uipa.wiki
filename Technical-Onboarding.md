@@ -72,12 +72,12 @@ As of 03/112024, you should be able to get a running website.
   - You should be able to follow all of the steps in the [Instructions](https://github.com/codewithaloha/froide#instructions-1) section of the [The Backend](https://github.com/codewithaloha/froide#the-backend).
 
 - Python 3.12 (released 10/02/2023)
-  - You'll need to change some of the versions specified in `requirements-test.txt`.
+  - You'll need to change some of the versions specified in `requirements-test.txt`. Included is a change to use the latest version of Django 4.2.
 
   ```
-  froide (main)$ git diff requirements-test.txt 
+  froide (main)$ git diff requirements-test.txt
   diff --git a/requirements-test.txt b/requirements-test.txt
-  index de4e71bd..a4a73bac 100644
+  index de4e71bd..3c9958be 100644
   --- a/requirements-test.txt
   +++ b/requirements-test.txt
   @@ -8,7 +8,7 @@
@@ -106,7 +106,16 @@ As of 03/112024, you should be able to get a running website.
   +celery>5.2.7
        # via
        #   -r requirements.in
-     #   django-celery-beat
+       #   django-celery-beat
+  @@ -94,7 +94,7 @@ distlib==0.3.6
+       # via virtualenv
+   dj-database-url==2.0.0
+       # via -r requirements.in
+  -django==4.2.1
+  +django~=4.2
+       # via
+       #   -r requirements.in
+       #   channels
   @@ -126,7 +126,7 @@ django-celery-beat==2.5.0
        # via -r requirements.in
    django-celery-email==3.0.0
@@ -176,12 +185,22 @@ As of 03/112024, you should be able to get a running website.
   -psycopg-binary==3.1.9
   -    # via psycopg
    pycairo==1.23.0
-       # via rlpyca
+       # via rlpycairo
+   pycodestyle==2.10.0
+  @@ -411,7 +409,7 @@ pytz==2023.3
+       #   django-timezone-field
+       #   djangorestframework
+       #   icalendar
+  -pyyaml==6.0
+  +pyyaml
+       # via
+       #   drf-spectacular
+       #   libcst
   ```
 - Python 3.9, 3.10, and 3.11
   - You can try using the all of the same changes to `requirements-test.txt` as Python 3.12 or selectively adding them as you hit build errors for various packages. For example: `ERROR: Failed building wheel for greenlet`.
 
-- We are using `Django 4.2.1` so refer to the [Django 4.2 Documentation](https://docs.djangoproject.com/en/4.2/) with suggestions for [First steps](https://docs.djangoproject.com/en/4.2/#first-steps) and links to tutorials.
+- We are using `Django 4.2` so refer to the [Django 4.2 Documentation](https://docs.djangoproject.com/en/4.2/) with suggestions for [First steps](https://docs.djangoproject.com/en/4.2/#first-steps) and links to tutorials. The mainstream support for `Django 4.2` ended 12/04/2023 but extended support will end after April 2026.
 
 When you install dependencies for the project, `pip` reads the `requirements-test.txt` file and tries to figure out all of the dependency relationships based on the the versions that are specified in `requirements-test.txt`. Relaxing the version specification lets `pip` find versions that work with the versions of Python and all of the packages that you are using.
 
