@@ -28,7 +28,7 @@ The benefits:
 - Ease of use: The objective is to make the process as easy as possible to make requests, removing numerous barriers erected by agencies to discourage requesters from asking questions. The form provided by the [Office of Information Practices](https://oip.hawaii.gov/) has the opportunity for mistakes (extending the already extremely long turn around time). Creating a web version should resolve some of the common filling out of the form mistakes. [See more forms here](https://oip.hawaii.gov/forms/)
 - Transparency: UIPA.org serves a gap in government services for people in Hawaii to find out what is happening in its government. Open sourcing the records request process allows everyone who is interested in the same information to look up previous requests if they are available, or at least their request will help the next person.
 
-The [Public First Law Center](https://www.publicfirstlaw.org/) has put together some excellent resources, in particular, [a grouping of some interesting responses from select government agencies](https://publicfirst.wpenginepowered.com/available-responses/), as well as a listing of some [common denials](https://publicfirst.wpenginepowered.com/common-denials/) from agencies.
+The [Public First Law Center](https://www.publicfirstlaw.org/) has put together some excellent resources, in particular, [a grouping of some interesting responses from select government agencies](https://publicfirst.wpenginepowered.com/available-responses/), as well as a listing of some [common denials](https://publicfirst.wpenginepowered.com/common-denials/), and [collected/curated reports](https://www.publicfirstlaw.org/reports/) from different agencies.
 
 # More Information
 
