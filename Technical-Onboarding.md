@@ -72,6 +72,8 @@ The work that needs to be done for UIPA.org is described in the [[INITIATIVE] A 
 
 To start working on a task, go to the [project board](https://github.com/orgs/CodeWithAloha/projects/14/views/1), pick one from the "TODO" column, and assign it to yourself. If you're going to work on a task that someone else is already assigned to, check with them about working together, and then either one can assign you to that task. There can be multiple people assigned to a task.
 
+To load data into UIPA.org, follow the [Seeding the Database](https://github.com/CodeWithAloha/uipa/blob/main/data/seed/Seeding.md) runbook.
+
 # Related Items
 
 - Froide's Documentation: https://froide.readthedocs.io/en/latest/
